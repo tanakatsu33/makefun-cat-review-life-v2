@@ -31,7 +31,7 @@ function validateEntry(entry: string): void {
 
 validateEntry(ENTRY_TEXT);
 
-// MAKEFUN_OUTPUT_DIR allows local runs; the judge reads /output/entry.txt.
+// MAKEFUN_OUTPUT_DIR allows local runs; unset or empty uses the judge's /output directory.
 const outputDirectory = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outputDirectory, { recursive: true });
 // Preserve the exact entry text: do not append a trailing newline.
